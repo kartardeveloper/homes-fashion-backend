@@ -1,0 +1,31 @@
+{
+  "name": "homesfashion",
+  "version": "1.0.0",
+  "description": "Homes Fashion App",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sarabjit Dhiman <isarabjitdhiman@gmail.com> (https://in.linkedin.com/in/sarabjitdhiman)",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.1",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.17.0",
+    "mongoose": "^8.16.1",
+    "multer": "^2.0.1",
+    "razorpay": "^2.9.6",
+    "slugify": "^1.6.6",
+    "twilio": "^5.7.3",
+    "winston": "^3.17.0"
+  }
+}
